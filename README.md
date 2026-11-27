@@ -85,7 +85,7 @@ IP address instead (the phone and computer must be on the same network):
 
 ```sh
 flutter build apk --release \
-  --dart-define=API_BASE_URL=http://185.186.245.104:8080
+  --dart-define=API_BASE_URL=http://45.112.195.82:8080
 ```
 
 Replace `192.168.1.10` with your computer's local IP. For a production build,
